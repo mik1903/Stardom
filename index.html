@@ -22,6 +22,7 @@
 
   <link rel="stylesheet" href="css/styles.css?v=56.1">
   <link rel="stylesheet" href="css/light-theme.css?v=3.0">
+  <link rel="stylesheet" href="css/hero-mep-scan.css">
 </head>
 <body>
 
@@ -189,8 +190,13 @@
             <span class="spotlight-sector-badge">BUILDING DESIGN</span>
           </div>
 
-          <div class="spotlight-card-media spotlight-card-media--exterior">
+          <div class="spotlight-card-media spotlight-card-media--exterior" id="hero-mep-scan" data-view="exterior">
             <img src="assets/projects/home-hero-exterior.webp" alt="Architectural rendering of a high-rise building at dusk" class="spotlight-base-image" width="1536" height="952" fetchpriority="high">
+            <div class="mep-scan-layer" aria-hidden="true">
+              <img src="assets/projects/home-hero-mep-cutaway.webp" alt="" width="1593" height="987" decoding="async">
+            </div>
+            <div class="mep-scan-beam" aria-hidden="true"></div>
+            <span class="mep-scan-label" aria-hidden="true">Exterior</span>
           </div>
 
           <div class="spotlight-card-body">
@@ -200,6 +206,7 @@
             </p>
 
             <div class="spotlight-action-row">
+              <button type="button" class="spotlight-case-study-btn mep-scan-control" aria-controls="hero-mep-scan" hidden>Show MEP cutaway</button>
               <a href="portfolio.html" class="spotlight-case-study-btn">
                 <span>View projects</span>
                 <span>&rarr;</span>
@@ -784,5 +791,6 @@
 
   <!-- Scripts -->
   <script src="js/main.js?v=47.0"></script>
+  <script src="js/hero-mep-scan.js" defer></script>
 </body>
 </html>

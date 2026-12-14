@@ -1,0 +1,26 @@
+#hero-mep-scan { --scan-position: 0%; isolation: isolate; }
+.mep-scan-layer {
+  position: absolute; inset: 0; z-index: 2;
+  clip-path: inset(0 0 calc(100% - var(--scan-position)) 0);
+  pointer-events: none;
+}
+.mep-scan-layer img { display: block; width: 100%; height: 100%; object-fit: fill; }
+.mep-scan-beam {
+  display: none; position: absolute; inset-inline: 0;
+  top: var(--scan-position); height: 2px; z-index: 4;
+  transform: translateY(-50%); pointer-events: none;
+  background: linear-gradient(90deg,#43c9f500,#74e6fa 20%,#e6fdff 50%,#74e6fa 80%,#43c9f500);
+  box-shadow: 0 0 11px #58dfef, 0 0 23px #40bde6;
+}
+#hero-mep-scan[data-view="scanning"] .mep-scan-beam { display: block; }
+.mep-scan-label {
+  position: absolute; bottom: .45rem; left: .45rem; z-index: 3;
+  border-radius: .25rem; padding: .32rem .5rem;
+  color: #fff; background: #101317e8; font-size: .72rem; line-height: 1.2;
+}
+.mep-scan-control[hidden] { display: none !important; }
+.mep-scan-control { min-height: 44px; cursor: pointer; }
+.mep-scan-control:focus-visible { outline: 2px solid var(--color-copper); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  #hero-mep-scan .mep-scan-beam { display: none !important; }
+}
