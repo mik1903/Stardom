@@ -834,6 +834,16 @@ button, input, select, textarea,
   z-index: 1;
 }
 
+/* Keep the complete architectural render in frame at every width. */
+.spotlight-card-media.spotlight-card-media--exterior {
+  aspect-ratio: 1536 / 952;
+}
+
+.spotlight-card-media--exterior .spotlight-base-image {
+  object-fit: contain;
+  filter: none;
+}
+
 /* Skeleton Layer: Internal MEP Plumbing, HVAC, Fire & Cable Trays */
 .spotlight-skeleton-wrapper {
   position: absolute;
