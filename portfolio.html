@@ -19,6 +19,7 @@
 
   <link rel="stylesheet" href="css/styles.css?v=57.0">
   <link rel="stylesheet" href="css/light-theme.css?v=4.0">
+  <link rel="stylesheet" href="css/project-profile.css?v=1">
 </head>
 <body>
 
@@ -158,7 +159,7 @@
           <span>Project Portfolio</span>
         </div>
         <h1 class="page-title">Project Portfolio</h1>
-        <p class="page-desc">Delivered residential, healthcare, institutional, landscape, and hospitality projects across Surat, Vadodara, Valsad, Umarpada, and Satara, Maharashtra.</p>
+        <p class="page-desc">Explore our project portfolio, including the 36 projects listed in the Stratum Engineering company profile, plus existing portfolio entries.</p>
       </div>
     </div>
   </section>
@@ -170,15 +171,15 @@
         <div class="portfolio-summary-stats">
           <div class="portfolio-stat-pill">
             <span class="portfolio-stat-dot"></span>
-            <span><strong>18</strong> Portfolio Projects</span>
+            <span><strong data-summary="projects">39</strong> Project Entries</span>
           </div>
           <div class="portfolio-stat-pill">
             <span class="portfolio-stat-dot"></span>
-            <span><strong>13</strong> Photo Case Studies</span>
+            <span><strong data-summary="galleries">13</strong> Photo Galleries</span>
           </div>
           <div class="portfolio-stat-pill">
             <span class="portfolio-stat-dot"></span>
-            <span><strong>5</strong> Healthcare &amp; Civic Roster</span>
+            <span><strong data-summary="directory">23</strong> Directory Entries</span>
           </div>
         </div>
         <div class="portfolio-jump-links">
@@ -188,13 +189,13 @@
       </div>
 
       <div class="portfolio-filters">
-        <button class="filter-btn active" data-filter="all">All Projects (18)</button>
-        <button class="filter-btn" data-filter="residential">Residential (6)</button>
-        <button class="filter-btn" data-filter="landscape">Landscape (4)</button>
-        <button class="filter-btn" data-filter="healthcare">Healthcare (4)</button>
-        <button class="filter-btn" data-filter="institutional">Institutional (2)</button>
-        <button class="filter-btn" data-filter="hospitality">Hospitality (1)</button>
-        <button class="filter-btn" data-filter="industrial">Industrial (1)</button>
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All Projects (39)</button>
+        <button class="filter-btn" data-filter="residential" aria-pressed="false">Residential (7)</button>
+        <button class="filter-btn" data-filter="landscape" aria-pressed="false">Landscape (8)</button>
+        <button class="filter-btn" data-filter="healthcare" aria-pressed="false">Healthcare (13)</button>
+        <button class="filter-btn" data-filter="institutional" aria-pressed="false">Institutional (6)</button>
+        <button class="filter-btn" data-filter="hospitality" aria-pressed="false">Hospitality (3)</button>
+        <button class="filter-btn" data-filter="industrial" aria-pressed="false">Industrial (2)</button>
       </div>
 
       <!-- SECTION 1: PROJECTS WITH PHOTOGRAPHY -->
@@ -205,7 +206,7 @@
             <h2 class="portfolio-section-title">Projects with Site &amp; Architectural Photos</h2>
             <p class="portfolio-section-subtitle">Select any project card or gallery button to inspect all available site photographs and architectural views.</p>
           </div>
-          <span class="portfolio-count-badge" id="photoProjectsCount">13 Projects &bull; 70 Photos</span>
+          <span class="portfolio-count-badge" id="photoProjectsCount">13 Galleries &bull; 70 Photos</span>
         </div>
 
         <div class="portfolio-grid">
@@ -230,6 +231,7 @@
                   <span>Portfolio #01 &bull; Surat</span>
                 </div>
                 <h3>Veer Supremus</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Veer Group</span></div>
               </div>
               <p>High-rise residential development in Surat featuring landscaped central courtyard, lounge decks, sports court, and swimming pool water feature.</p>
               <div class="project-meta-chips">
@@ -245,7 +247,7 @@
           </div>
 
           <!-- 2. Biodiversity Park -->
-          <div class="portfolio-card" data-category="landscape" data-project-title="Biodiversity Park" data-project-location="Surat" data-gallery='[{"src":"assets/projects/biodiversity-park-01.jpg","caption":"Landscaped Walkway"},{"src":"assets/projects/biodiversity-park-02.jpg","caption":"Walkway (Night View)"},{"src":"assets/projects/biodiversity-park-03.jpg","caption":"Site Context (Aerial View)"},{"src":"assets/projects/biodiversity-park-04.jpg","caption":"Main Entrance Gate"},{"src":"assets/projects/biodiversity-park-05.jpg","caption":"Riverfront Park (Aerial View)"}]'>
+          <div class="portfolio-card" data-category="landscape" data-project-count="4" data-project-title="Biodiversity Park" data-project-location="Surat" data-gallery='[{"src":"assets/projects/biodiversity-park-01.jpg","caption":"Landscaped Walkway"},{"src":"assets/projects/biodiversity-park-02.jpg","caption":"Walkway (Night View)"},{"src":"assets/projects/biodiversity-park-03.jpg","caption":"Site Context (Aerial View)"},{"src":"assets/projects/biodiversity-park-04.jpg","caption":"Main Entrance Gate"},{"src":"assets/projects/biodiversity-park-05.jpg","caption":"Riverfront Park (Aerial View)"}]'>
             <div class="portfolio-img-box has-gallery">
               <img src="assets/projects/biodiversity-park-05.jpg" alt="Biodiversity Park Landscape Project Surat" loading="lazy">
               <span class="portfolio-tag-overlay">Landscape</span>
@@ -265,6 +267,7 @@
                   <span>Portfolio #02 &bull; Surat</span>
                 </div>
                 <h3>Biodiversity Park</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Shyanil Patel</span><details class="profile-zones"><summary>4 projects in the company profile</summary><ul><li>Development of Recreational Park (Zone A), Biodiversity Park</li><li>Development of Recreational Park (Zone C), Biodiversity Park</li><li>Development of Recreational Park (Zone D), Biodiversity Park</li><li>Development of Recreational Park (Zone E), Biodiversity Park</li></ul></details></div>
               </div>
               <p>Large-scale riverfront landscape park in Surat featuring illuminated pedestrian walkways, site landscaping, and riverfront public grounds.</p>
               <div class="project-meta-chips">
@@ -335,6 +338,7 @@
                   <span>Portfolio #08 &bull; Surat</span>
                 </div>
                 <h3>Shivay North Shore</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Sanjay Joshi</span><span class="profile-listing">Profile listing: Shivay North Shore @ Pal</span></div>
               </div>
               <p>Waterfront residential complex in Surat designed with podium gardens, pavilions, event plaza, and zen garden.</p>
               <div class="project-meta-chips">
@@ -370,6 +374,7 @@
                   <span>Portfolio #10 &bull; Surat</span>
                 </div>
                 <h3>Coral Aroma</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Raman Patel</span><span class="profile-listing">Profile listing: Coral Aroma @ Vesu, Surat</span></div>
               </div>
               <p>Twin-tower residential development in Surat featuring gymnasium, banquet hall, landscaped central courtyard garden, and entrance promenade.</p>
               <div class="project-meta-chips">
@@ -405,6 +410,7 @@
                   <span>Portfolio #11 &bull; Satara, Maharashtra</span>
                 </div>
                 <h3>The Bean Bro Cafe</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kiran Jagtap</span><span class="profile-listing">Profile listing: Restaurant @ Satara, Maharashtra</span></div>
               </div>
               <p>Hospitality project in Satara, Maharashtra with glass facade, edge-lit stone pathways, outdoor terrace, stepped seating, washrooms, and interior bar lounge lighting.</p>
               <div class="project-meta-chips">
@@ -440,6 +446,7 @@
                   <span>Portfolio #12 &bull; Valsad</span>
                 </div>
                 <h3>Divyesh Apartment</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Rahul Desai</span><span class="profile-listing">Profile listing: Divyesh Apartment, Valsad</span></div>
               </div>
               <p>Multi-storey residential and ground-level retail apartment building in Valsad.</p>
               <div class="project-meta-chips">
@@ -475,6 +482,7 @@
                   <span>Portfolio #13 &bull; Surat</span>
                 </div>
                 <h3>Veer Amanta</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Veer Group</span></div>
               </div>
               <p>Contemporary residential towers in Surat complete with evening facade lighting, courtyard greens, and shaded garden seating pavilions.</p>
               <div class="project-meta-chips">
@@ -510,6 +518,7 @@
                   <span>Portfolio #14 &bull; Surat</span>
                 </div>
                 <h3>Shahid Veer Bhagat Singh Garden</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Shyanil Patel</span><span class="profile-listing">Profile listing: Shahid Veer Bhagat Singh Garden, Surat</span></div>
               </div>
               <p>Tree-lined public urban garden in Surat featuring paved pedestrian walkways, pathway lighting, and shaded outdoor seating areas.</p>
               <div class="project-meta-chips">
@@ -545,6 +554,7 @@
                   <span>Portfolio #15 &bull; Surat</span>
                 </div>
                 <h3>Final Sant Shree Tulsidas Garden</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Shyanil Patel</span><span class="profile-listing">Profile listing: Sant Shree Tulsidas Garden, Surat</span></div>
               </div>
               <p>Landscaped neighborhood park in Surat designed with octagonal perimeter walkways, shaded pavilions, lawn zones, and garden pole lighting.</p>
               <div class="project-meta-chips">
@@ -615,6 +625,7 @@
                   <span>Portfolio #17 &bull; Surat</span>
                 </div>
                 <h3>Surat Dream City Garden</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Shyanil Patel</span><span class="profile-listing">Profile listing: Garden @ Dream City, Khajod, Surat</span></div>
               </div>
               <p>Large-scale public park in Surat Dream City featuring tensile-canopy central seating plaza, landscaped trails, water channel, and monumental entrance gate.</p>
               <div class="project-meta-chips">
@@ -650,6 +661,7 @@
                   <span>Portfolio #18 &bull; Palsana, Surat</span>
                 </div>
                 <h3>Bhagyashree Textile Park</h3>
+                <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Raman Patel</span><span class="profile-listing">Profile listing: Bhagyashree Industry @ Italva, Palsana</span></div>
               </div>
               <p>Industrial textile park development in Palsana, Surat featuring monumental entrance gate, planned industrial plot layout, wide internal roads, and site infrastructure.</p>
               <div class="project-meta-chips">
@@ -666,15 +678,15 @@
         </div>
       </div>
 
-      <!-- SECTION 2: ADDITIONAL EXECUTED PROJECTS (WITHOUT PHOTOS) -->
+      <!-- SECTION 2: ADDITIONAL PROJECTS (WITHOUT PHOTOS) -->
       <div class="portfolio-directory-section" id="project-directory">
         <div class="portfolio-section-header">
           <div>
-            <div class="portfolio-section-eyebrow">&mdash; 02 / HEALTHCARE &amp; CIVIC DIRECTORY</div>
+            <div class="portfolio-section-eyebrow">&mdash; 02 / ADDITIONAL PROJECT DIRECTORY</div>
             <h2 class="portfolio-section-title">Additional Portfolio Projects</h2>
-            <p class="portfolio-section-subtitle">Delivered healthcare facilities and public civic infrastructure projects listed in our engineering portfolio without public site photography.</p>
+            <p class="portfolio-section-subtitle">Company-profile and existing portfolio listings without public project photography.</p>
           </div>
-          <span class="portfolio-count-badge" id="listProjectsCount">5 Projects</span>
+          <span class="portfolio-count-badge" id="listProjectsCount">23 Projects</span>
         </div>
 
         <div class="project-roster-list">
@@ -695,6 +707,7 @@
                 </span>
               </div>
               <h3 class="roster-title">SDH Health Center</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span><span class="profile-listing">Profile listing: Sub-District Hospital @ Umarpada</span></div>
               <p class="roster-desc">Sub-District Hospital (SDH) healthcare infrastructure and MEP building services engineering in Umarpada.</p>
               <div class="roster-tags">
                 <span class="meta-chip">Healthcare Facility</span>
@@ -753,6 +766,7 @@
                 </span>
               </div>
               <h3 class="roster-title">Maharana Pratap Community Hall</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span><span class="profile-listing">Profile listing: Maharana Pratap Hall @ Parsiwad-Gopipura, Surat</span></div>
               <p class="roster-desc">Public civic gathering hall in Gopipura, Surat engineered for high-occupancy HVAC, electrical distribution, plumbing, and fire safety.</p>
               <div class="roster-tags">
                 <span class="meta-chip">Civic &amp; Community</span>
@@ -782,6 +796,7 @@
                 </span>
               </div>
               <h3 class="roster-title">50-Bed Hospital</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span><span class="profile-listing">Profile listing: SMC 50-Bed Hospital, Rudh-Magdalla, Surat</span></div>
               <p class="roster-desc">50-bed hospital development in Magdalla, Surat designed with clinical ventilation, backup electrical power, and hospital plumbing systems.</p>
               <div class="roster-tags">
                 <span class="meta-chip">50-Bed Healthcare</span>
@@ -811,6 +826,7 @@
                 </span>
               </div>
               <h3 class="roster-title">MMH Hospital</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Snehal Shah</span><span class="profile-listing">Profile listing: MMH Hospital, Vesu</span></div>
               <p class="roster-desc">Hospital building services engineering in Vesu, Surat supporting medical utility coordination, fire protection, and electrical load planning.</p>
               <div class="roster-tags">
                 <span class="meta-chip">Healthcare Facility</span>
@@ -821,6 +837,276 @@
             <div class="roster-actions-col">
               <button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button>
             </div>
+          </article>
+
+          <article class="project-roster-item" data-category="landscape">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg></div>
+              <span class="roster-ref-no">#19</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Landscape</span><span class="roster-location">Panas</span></div>
+              <h3 class="roster-title">Beautification of &quot;WalkWay&quot; at Panas</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Rutvan Sheth</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Landscape</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="healthcare">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></svg></div>
+              <span class="roster-ref-no">#20</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Healthcare</span><span class="roster-location">Singanpore, Surat</span></div>
+              <h3 class="roster-title">Health Center Building, Singanpore, Surat</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Healthcare</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="healthcare">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></svg></div>
+              <span class="roster-ref-no">#21</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Healthcare</span><span class="roster-location">Katargam, Surat</span></div>
+              <h3 class="roster-title">Health Center Building, Katargam, Surat</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Healthcare</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="healthcare">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></svg></div>
+              <span class="roster-ref-no">#22</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Healthcare</span><span class="roster-location">Chaprabhata, Surat</span></div>
+              <h3 class="roster-title">Health Center Building, Chaprabhata, Surat</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Healthcare</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="healthcare">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></svg></div>
+              <span class="roster-ref-no">#23</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Healthcare</span><span class="roster-location">Althan, Surat</span></div>
+              <h3 class="roster-title">Health Center Building, Althan, Surat</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Healthcare</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="hospitality">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg></div>
+              <span class="roster-ref-no">#24</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Hospitality</span><span class="roster-location">Location not listed</span></div>
+              <h3 class="roster-title">Reliance Mid-Day Meal Centre</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Rutvan Sheth</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Hospitality</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="institutional">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg></div>
+              <span class="roster-ref-no">#25</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Institutional &amp; Civic</span><span class="roster-location">Damka</span></div>
+              <h3 class="roster-title">Public Library @ Damka</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Rutvan Sheth</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Institutional &amp; Civic</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="institutional">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg></div>
+              <span class="roster-ref-no">#26</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Institutional &amp; Civic</span><span class="roster-location">Shivrampura</span></div>
+              <h3 class="roster-title">Public Library @ Shivrampura</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Rutvan Sheth</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Institutional &amp; Civic</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="institutional">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg></div>
+              <span class="roster-ref-no">#27</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Institutional &amp; Civic</span><span class="roster-location">Limbayat</span></div>
+              <h3 class="roster-title">Community Hall @ Limbayat</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Institutional &amp; Civic</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="healthcare">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></svg></div>
+              <span class="roster-ref-no">#28</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Healthcare</span><span class="roster-location">Mehsana</span></div>
+              <h3 class="roster-title">Ayurvedic Hospital @ Mehsana</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Healthcare</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="healthcare">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></svg></div>
+              <span class="roster-ref-no">#29</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Healthcare</span><span class="roster-location">Umalla, Bharuch</span></div>
+              <h3 class="roster-title">Hospital Building @ Umalla, Bharuch</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Healthcare</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="healthcare">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></svg></div>
+              <span class="roster-ref-no">#30</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Healthcare</span><span class="roster-location">Ammod</span></div>
+              <h3 class="roster-title">Hospital Building @ Ammod</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Kirti Patel</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Healthcare</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="hospitality">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg></div>
+              <span class="roster-ref-no">#31</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Hospitality</span><span class="roster-location">Location not listed</span></div>
+              <h3 class="roster-title">Reliance Crackers Canteen</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Rutvan Sheth</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Hospitality</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="residential">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg></div>
+              <span class="roster-ref-no">#32</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Residential</span><span class="roster-location">VIP Road, Surat</span></div>
+              <h3 class="roster-title">Emerald Shaligram @ VIP Road, Surat</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Mr. Niki Panchali</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Residential</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="healthcare">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></svg></div>
+              <span class="roster-ref-no">#33</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Healthcare</span><span class="roster-location">Ahmedabad</span></div>
+              <h3 class="roster-title">Hospital at Ahmedabad</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> UHPL Pvt. Ltd.</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Healthcare</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="industrial">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg></div>
+              <span class="roster-ref-no">#34</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Industrial</span><span class="roster-location">Kim</span></div>
+              <h3 class="roster-title">Warehouse @ Kim</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> Wallspace Architects</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Industrial</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="institutional">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg></div>
+              <span class="roster-ref-no">#35</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Institutional &amp; Civic</span><span class="roster-location">Mumbai</span></div>
+              <h3 class="roster-title">Paramdham Ashram, Mumbai</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> UHPL Pvt. Ltd.</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Institutional &amp; Civic</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
+          </article>
+
+          <article class="project-roster-item" data-category="healthcare">
+            <div class="roster-badge-col">
+              <div class="roster-icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></svg></div>
+              <span class="roster-ref-no">#36</span>
+            </div>
+            <div class="roster-main-col">
+              <div class="roster-top-meta"><span class="roster-sector-pill">Healthcare</span><span class="roster-location">Ahmedabad</span></div>
+              <h3 class="roster-title">Empathy Hospital, Ahmedabad</h3>
+              <div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> UHPL Pvt. Ltd.</span></div>
+              <p class="roster-desc">Listed in the Stratum Engineering company profile.</p>
+              <div class="roster-tags"><span class="meta-chip">Company profile</span><span class="meta-chip">Healthcare</span></div>
+            </div>
+            <div class="roster-actions-col"><button type="button" class="btn btn-outline trigger-modal">Discuss similar project &rarr;</button></div>
           </article>
         </div>
       </div>
@@ -1014,6 +1300,6 @@
   </div>
 
   <button class="back-to-top"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg></button>
-  <script src="js/main.js?v=48.0"></script>
+  <script src="js/main.js?v=49.0"></script>
 </body>
 </html>

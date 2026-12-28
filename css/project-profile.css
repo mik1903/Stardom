@@ -1,0 +1,20 @@
+/* Company-profile statistics and project metadata; preserves existing brand tokens. */
+.profile-experience{padding:clamp(32px,5vw,64px) 0;background:var(--color-bg-base);border-block:1px solid var(--color-border,rgba(128,128,128,.25))}
+.profile-experience-heading{text-align:center;margin:0 auto 24px}
+.profile-eyebrow{color:var(--color-copper);font-size:.78rem;font-weight:700;letter-spacing:.13em;margin:0 0 10px}
+.profile-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--color-border,rgba(128,128,128,.25));border-radius:12px;overflow:hidden}
+.profile-stat{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:clamp(18px,3vw,36px) 14px;min-width:0}
+.profile-stat+.profile-stat{border-left:1px solid var(--color-border,rgba(128,128,128,.25))}
+.profile-stat-value{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:800;line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums;color:var(--color-copper)}
+.profile-stat-label{font-size:clamp(1rem,2vw,1.25rem);font-weight:700;color:var(--color-text-title);line-height:1.25}
+.profile-stat-caption{font-size:.88rem;color:var(--color-text-body);line-height:1.4;max-width:24ch}
+.profile-portfolio-link{display:table;margin:22px auto 0;color:var(--color-copper);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.profile-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.project-profile-meta{display:flex;flex-direction:column;align-items:flex-start;gap:4px;font-size:.85rem;line-height:1.45;margin:8px 0;color:var(--color-text-body);overflow-wrap:anywhere}
+.project-client strong{color:var(--color-text-title);font-weight:700}
+.profile-listing{font-size:.78rem;opacity:.9}
+.profile-zones{width:100%;font-size:.78rem}
+.profile-zones summary{color:var(--color-copper);font-weight:700;cursor:pointer}
+.profile-zones ul{margin:6px 0 0;padding-left:18px}
+.profile-zones li+li{margin-top:4px}
+@media(max-width:560px){.profile-stat-grid{grid-template-columns:1fr}.profile-stat{align-items:flex-start;text-align:left;display:grid;grid-template-columns:72px 1fr;column-gap:16px;padding:16px}.profile-stat-value{grid-row:span 2;align-self:center}.profile-stat+.profile-stat{border-left:0;border-top:1px solid var(--color-border,rgba(128,128,128,.25))}.profile-stat-caption{max-width:none}}
