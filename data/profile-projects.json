@@ -1,0 +1,1309 @@
+[
+  {
+    "id": "proj-1",
+    "portfolioNo": 1,
+    "title": "Veer Supremus",
+    "category": "residential",
+    "sector": "Residential",
+    "location": "Surat",
+    "area": "Multi-Tower Residential Development",
+    "hasPhotos": true,
+    "image": "assets/projects/veer-supremus-01.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/veer-supremus-01.jpg",
+        "caption": "Exterior View (Evening)"
+      },
+      {
+        "src": "assets/projects/veer-supremus-02.jpg",
+        "caption": "Main Entrance"
+      },
+      {
+        "src": "assets/projects/veer-supremus-03.jpg",
+        "caption": "Tower Facade & Courtyard"
+      },
+      {
+        "src": "assets/projects/veer-supremus-04.jpg",
+        "caption": "Central Lawn & Landscape"
+      },
+      {
+        "src": "assets/projects/veer-supremus-05.jpg",
+        "caption": "Landscaped Walkway & Seating Deck"
+      },
+      {
+        "src": "assets/projects/veer-supremus-06.jpg",
+        "caption": "Covered Lounge Deck"
+      },
+      {
+        "src": "assets/projects/veer-supremus-07.jpg",
+        "caption": "Garden Pathway"
+      },
+      {
+        "src": "assets/projects/veer-supremus-08.jpg",
+        "caption": "Sports Court"
+      },
+      {
+        "src": "assets/projects/veer-supremus-09.jpg",
+        "caption": "Swimming Pool & Water Feature"
+      }
+    ],
+    "description": "High-rise residential development in Surat featuring landscaped central courtyard, lounge decks, sports court, and swimming pool water feature.",
+    "tags": [
+      "Residential Project",
+      "Surat",
+      "9 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 29,
+        "title": "Veer Supremus",
+        "client": "Veer Group"
+      }
+    ],
+    "client": "Veer Group",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-2",
+    "portfolioNo": 2,
+    "title": "Biodiversity Park",
+    "category": "landscape",
+    "sector": "Landscape",
+    "location": "Surat",
+    "area": "Riverfront Public Park",
+    "hasPhotos": true,
+    "image": "assets/projects/biodiversity-park-05.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/biodiversity-park-01.jpg",
+        "caption": "Landscaped Walkway"
+      },
+      {
+        "src": "assets/projects/biodiversity-park-02.jpg",
+        "caption": "Walkway (Night View)"
+      },
+      {
+        "src": "assets/projects/biodiversity-park-03.jpg",
+        "caption": "Site Context (Aerial View)"
+      },
+      {
+        "src": "assets/projects/biodiversity-park-04.jpg",
+        "caption": "Main Entrance Gate"
+      },
+      {
+        "src": "assets/projects/biodiversity-park-05.jpg",
+        "caption": "Riverfront Park (Aerial View)"
+      }
+    ],
+    "description": "Large-scale riverfront landscape park in Surat featuring illuminated pedestrian walkways, site landscaping, and riverfront public grounds.",
+    "tags": [
+      "Landscape Project",
+      "Surat",
+      "5 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 1,
+        "title": "Development of Recreational Park (Zone A), Biodiversity Park",
+        "client": "Mr. Shyanil Patel"
+      },
+      {
+        "number": 2,
+        "title": "Development of Recreational Park (Zone C), Biodiversity Park",
+        "client": "Mr. Shyanil Patel"
+      },
+      {
+        "number": 3,
+        "title": "Development of Recreational Park (Zone D), Biodiversity Park",
+        "client": "Mr. Shyanil Patel"
+      },
+      {
+        "number": 4,
+        "title": "Development of Recreational Park (Zone E), Biodiversity Park",
+        "client": "Mr. Shyanil Patel"
+      }
+    ],
+    "client": "Mr. Shyanil Patel",
+    "projectCount": 4
+  },
+  {
+    "id": "proj-6",
+    "portfolioNo": 6,
+    "title": "NSTI (Women)",
+    "category": "institutional",
+    "sector": "Institutional",
+    "location": "Vadodara",
+    "area": "Institutional Campus",
+    "hasPhotos": true,
+    "image": "assets/projects/nsti-women-04.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/nsti-women-01.jpg",
+        "caption": "Front Elevation (Panoramic)"
+      },
+      {
+        "src": "assets/projects/nsti-women-02.jpg",
+        "caption": "Campus Pathway"
+      },
+      {
+        "src": "assets/projects/nsti-women-03.jpg",
+        "caption": "Main Entrance"
+      },
+      {
+        "src": "assets/projects/nsti-women-04.jpg",
+        "caption": "Front Elevation"
+      },
+      {
+        "src": "assets/projects/nsti-women-05.jpg",
+        "caption": "Campus Approach"
+      },
+      {
+        "src": "assets/projects/nsti-women-06.jpg",
+        "caption": "Front Elevation with Landscape"
+      }
+    ],
+    "description": "National Skill Training Institute (Women) institutional campus in Vadodara, including main academic building, campus approach, and landscaped grounds.",
+    "tags": [
+      "Institutional Project",
+      "Vadodara",
+      "6 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025"
+  },
+  {
+    "id": "proj-8",
+    "portfolioNo": 8,
+    "title": "Shivay North Shore",
+    "category": "residential",
+    "sector": "Residential",
+    "location": "Surat",
+    "area": "Riverside Residential Towers",
+    "hasPhotos": true,
+    "image": "assets/projects/shivay-north-shore-02.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/shivay-north-shore-01.jpg",
+        "caption": "River View (Dusk)"
+      },
+      {
+        "src": "assets/projects/shivay-north-shore-02.jpg",
+        "caption": "Evening View"
+      },
+      {
+        "src": "assets/projects/shivay-north-shore-03.jpg",
+        "caption": "Exterior View"
+      },
+      {
+        "src": "assets/projects/shivay-north-shore-04.jpg",
+        "caption": "Zen Garden (Night View)"
+      },
+      {
+        "src": "assets/projects/shivay-north-shore-05.jpg",
+        "caption": "Event Plaza"
+      },
+      {
+        "src": "assets/projects/shivay-north-shore-06.jpg",
+        "caption": "Podium Garden & Pavilions"
+      },
+      {
+        "src": "assets/projects/shivay-north-shore-07.jpg",
+        "caption": "Main Entrance Gate"
+      }
+    ],
+    "description": "Waterfront residential complex in Surat designed with podium gardens, pavilions, event plaza, and zen garden.",
+    "tags": [
+      "Residential Project",
+      "Surat",
+      "7 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 15,
+        "title": "Shivay North Shore @ Pal",
+        "client": "Mr. Sanjay Joshi"
+      }
+    ],
+    "client": "Mr. Sanjay Joshi",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-10",
+    "portfolioNo": 10,
+    "title": "Coral Aroma",
+    "category": "residential",
+    "sector": "Residential",
+    "location": "Surat",
+    "area": "Residential Towers & Club Amenities",
+    "hasPhotos": true,
+    "image": "assets/projects/coral-aroma-01.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/coral-aroma-01.jpg",
+        "caption": "Entrance & Facade (Evening)"
+      },
+      {
+        "src": "assets/projects/coral-aroma-02.jpg",
+        "caption": "Exterior View"
+      },
+      {
+        "src": "assets/projects/coral-aroma-03.jpg",
+        "caption": "Gymnasium"
+      },
+      {
+        "src": "assets/projects/coral-aroma-04.jpg",
+        "caption": "Banquet Hall"
+      },
+      {
+        "src": "assets/projects/coral-aroma-05.jpg",
+        "caption": "Towers (Upward View)"
+      },
+      {
+        "src": "assets/projects/coral-aroma-06.jpg",
+        "caption": "Aerial View"
+      },
+      {
+        "src": "assets/projects/coral-aroma-07.jpg",
+        "caption": "Central Courtyard Garden"
+      }
+    ],
+    "description": "Twin-tower residential development in Surat featuring gymnasium, banquet hall, landscaped central courtyard garden, and entrance promenade.",
+    "tags": [
+      "Residential Project",
+      "Surat",
+      "7 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 27,
+        "title": "Coral Aroma @ Vesu, Surat",
+        "client": "Mr. Raman Patel"
+      }
+    ],
+    "client": "Mr. Raman Patel",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-11",
+    "portfolioNo": 11,
+    "title": "The Bean Bro Cafe",
+    "category": "hospitality",
+    "sector": "Hospitality",
+    "location": "Satara, Maharashtra",
+    "area": "Cafe & Outdoor Terrace",
+    "hasPhotos": true,
+    "image": "assets/projects/the-bean-bro-cafe-02.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/the-bean-bro-cafe-01.jpg",
+        "caption": "Covered Walkway"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-02.jpg",
+        "caption": "Glass Facade & Deck (Night)"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-03.jpg",
+        "caption": "Stone Pathway with Edge Lighting"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-04.jpg",
+        "caption": "Stone Pathway (Night)"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-05.jpg",
+        "caption": "Stepped Seating"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-06.jpg",
+        "caption": "Washroom"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-07.jpg",
+        "caption": "Handcrafted Bamboo Pendant Lights"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-08.jpg",
+        "caption": "Outdoor Terrace (Dusk)"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-09.jpg",
+        "caption": "Interior Lounge & Bar Counter"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-10.jpg",
+        "caption": "Cane Pendant Lights"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-11.jpg",
+        "caption": "Interior Flooring Pattern & Bar"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-12.jpg",
+        "caption": "Cafe Frontage (Dusk)"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-13.jpg",
+        "caption": "View Through Glass Facade"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-14.jpg",
+        "caption": "Window Bar Seating"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-15.jpg",
+        "caption": "Bar Counter"
+      },
+      {
+        "src": "assets/projects/the-bean-bro-cafe-16.jpg",
+        "caption": "Interior Seating & Bar"
+      }
+    ],
+    "description": "Hospitality project in Satara, Maharashtra with glass facade, edge-lit stone pathways, outdoor terrace, stepped seating, washrooms, and interior bar lounge lighting.",
+    "tags": [
+      "Hospitality Project",
+      "Satara, Maharashtra",
+      "16 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 28,
+        "title": "Restaurant @ Satara, Maharashtra",
+        "client": "Mr. Kiran Jagtap"
+      }
+    ],
+    "client": "Mr. Kiran Jagtap",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-12",
+    "portfolioNo": 12,
+    "title": "Divyesh Apartment",
+    "category": "residential",
+    "sector": "Residential",
+    "location": "Valsad",
+    "area": "Mixed-Use Residential",
+    "hasPhotos": true,
+    "image": "assets/projects/divyesh-apartment-01.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/divyesh-apartment-01.jpg",
+        "caption": "Exterior View"
+      }
+    ],
+    "description": "Multi-storey residential and ground-level retail apartment building in Valsad.",
+    "tags": [
+      "Residential Project",
+      "Valsad",
+      "1 Photo"
+    ],
+    "featured": true,
+    "completionYear": "2024",
+    "profileEntries": [
+      {
+        "number": 21,
+        "title": "Divyesh Apartment, Valsad",
+        "client": "Mr. Rahul Desai"
+      }
+    ],
+    "client": "Mr. Rahul Desai",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-13",
+    "portfolioNo": 13,
+    "title": "Veer Amanta",
+    "category": "residential",
+    "sector": "Residential",
+    "location": "Surat",
+    "area": "Residential Towers & Courtyard",
+    "hasPhotos": true,
+    "image": "assets/projects/veer-amanta-01.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/veer-amanta-01.jpg",
+        "caption": "Exterior View"
+      },
+      {
+        "src": "assets/projects/veer-amanta-02.jpg",
+        "caption": "Courtyard & Garden Pavilions"
+      },
+      {
+        "src": "assets/projects/veer-amanta-03.jpg",
+        "caption": "Exterior View (Evening) & Entrance"
+      },
+      {
+        "src": "assets/projects/veer-amanta-04.jpg",
+        "caption": "Seating Pavilions"
+      }
+    ],
+    "description": "Contemporary residential towers in Surat complete with evening facade lighting, courtyard greens, and shaded garden seating pavilions.",
+    "tags": [
+      "Residential Project",
+      "Surat",
+      "4 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 30,
+        "title": "Veer Amanta",
+        "client": "Veer Group"
+      }
+    ],
+    "client": "Veer Group",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-14",
+    "portfolioNo": 14,
+    "title": "Shahid Veer Bhagat Singh Garden",
+    "category": "landscape",
+    "sector": "Landscape",
+    "location": "Surat",
+    "area": "Public Urban Garden",
+    "hasPhotos": true,
+    "image": "assets/projects/shahid-veer-bhagat-singh-garden-01.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/shahid-veer-bhagat-singh-garden-01.jpg",
+        "caption": "Garden Walkway & Seating Area"
+      },
+      {
+        "src": "assets/projects/shahid-veer-bhagat-singh-garden-02.jpg",
+        "caption": "Tree-Lined Garden Path"
+      }
+    ],
+    "description": "Tree-lined public urban garden in Surat featuring paved pedestrian walkways, pathway lighting, and shaded outdoor seating areas.",
+    "tags": [
+      "Landscape Project",
+      "Surat",
+      "2 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 24,
+        "title": "Shahid Veer Bhagat Singh Garden, Surat",
+        "client": "Mr. Shyanil Patel"
+      }
+    ],
+    "client": "Mr. Shyanil Patel",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-15",
+    "portfolioNo": 15,
+    "title": "Final Sant Shree Tulsidas Garden",
+    "category": "landscape",
+    "sector": "Landscape",
+    "location": "Surat",
+    "area": "Community Park & Garden",
+    "hasPhotos": true,
+    "image": "assets/projects/final-sant-shree-tulsidas-garden-01.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/final-sant-shree-tulsidas-garden-01.jpg",
+        "caption": "Garden Layout (Aerial View)"
+      }
+    ],
+    "description": "Landscaped neighborhood park in Surat designed with octagonal perimeter walkways, shaded pavilions, lawn zones, and garden pole lighting.",
+    "tags": [
+      "Landscape Project",
+      "Surat",
+      "1 Photo"
+    ],
+    "featured": true,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 25,
+        "title": "Sant Shree Tulsidas Garden, Surat",
+        "client": "Mr. Shyanil Patel"
+      }
+    ],
+    "client": "Mr. Shyanil Patel",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-16",
+    "portfolioNo": 16,
+    "title": "Meera Heights",
+    "category": "residential",
+    "sector": "Residential",
+    "location": "Surat",
+    "area": "Multi-Tower Residential Complex",
+    "hasPhotos": true,
+    "image": "assets/projects/meera-heights-02.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/meera-heights-01.jpg",
+        "caption": "Front Elevation & Entrance Gate"
+      },
+      {
+        "src": "assets/projects/meera-heights-02.jpg",
+        "caption": "Evening View"
+      },
+      {
+        "src": "assets/projects/meera-heights-03.jpg",
+        "caption": "Front Elevation (Alternate View)"
+      },
+      {
+        "src": "assets/projects/meera-heights-04.jpg",
+        "caption": "Internal Driveway & Parking Entry"
+      },
+      {
+        "src": "assets/projects/meera-heights-05.jpg",
+        "caption": "Aerial View"
+      }
+    ],
+    "description": "Multi-tower high-rise residential development in Surat featuring grand entrance plaza, internal driveway, basement parking entry, and landscaped podium.",
+    "tags": [
+      "Residential Project",
+      "Surat",
+      "5 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025"
+  },
+  {
+    "id": "proj-17",
+    "portfolioNo": 17,
+    "title": "Surat Dream City Garden",
+    "category": "landscape",
+    "sector": "Landscape",
+    "location": "Surat",
+    "area": "Dream City Public Park",
+    "hasPhotos": true,
+    "image": "assets/projects/surat-dream-city-garden-01.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/surat-dream-city-garden-01.jpg",
+        "caption": "Garden Layout (Aerial View)"
+      },
+      {
+        "src": "assets/projects/surat-dream-city-garden-02.jpg",
+        "caption": "Entrance Gate & Central Plaza (Aerial View)"
+      },
+      {
+        "src": "assets/projects/surat-dream-city-garden-03.jpg",
+        "caption": "Main Entrance Gate"
+      }
+    ],
+    "description": "Large-scale public park in Surat Dream City featuring tensile-canopy central seating plaza, landscaped trails, water channel, and monumental entrance gate.",
+    "tags": [
+      "Landscape Project",
+      "Surat",
+      "3 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 31,
+        "title": "Garden @ Dream City, Khajod, Surat",
+        "client": "Mr. Shyanil Patel"
+      }
+    ],
+    "client": "Mr. Shyanil Patel",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-18",
+    "portfolioNo": 18,
+    "title": "Bhagyashree Textile Park",
+    "category": "industrial",
+    "sector": "Industrial",
+    "location": "Palsana, Surat",
+    "area": "Industrial Textile Park",
+    "hasPhotos": true,
+    "image": "assets/projects/bhagyashree-textile-park-01.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/bhagyashree-textile-park-01.jpg",
+        "caption": "Main Entrance Gate (Aerial View)"
+      },
+      {
+        "src": "assets/projects/bhagyashree-textile-park-02.jpg",
+        "caption": "Main Entrance Gate"
+      },
+      {
+        "src": "assets/projects/bhagyashree-textile-park-03.jpg",
+        "caption": "Plot Layout & Internal Roads (Aerial View)"
+      },
+      {
+        "src": "assets/projects/bhagyashree-textile-park-04.jpg",
+        "caption": "Site Context (Aerial View)"
+      }
+    ],
+    "description": "Industrial textile park development in Palsana, Surat featuring monumental entrance gate, planned industrial plot layout, wide internal roads, and site infrastructure.",
+    "tags": [
+      "Industrial Project",
+      "Palsana, Surat",
+      "4 Photos"
+    ],
+    "featured": true,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 16,
+        "title": "Bhagyashree Industry @ Italva, Palsana",
+        "client": "Mr. Raman Patel"
+      }
+    ],
+    "client": "Mr. Raman Patel",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-3",
+    "portfolioNo": 3,
+    "title": "SDH Health Center",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Umarpada",
+    "area": "Sub-District Health Center",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Sub-District Hospital (SDH) healthcare infrastructure and MEP building services engineering in Umarpada.",
+    "tags": [
+      "Healthcare Facility",
+      "MEP Engineering",
+      "Umarpada"
+    ],
+    "featured": false,
+    "completionYear": "2024",
+    "profileEntries": [
+      {
+        "number": 20,
+        "title": "Sub-District Hospital @ Umarpada",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "client": "Mr. Kirti Patel",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-4",
+    "portfolioNo": 4,
+    "title": "CSC Health Center",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Umarpada",
+    "area": "Community Health Center",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Community health center facility engineering covering power, plumbing, ventilation, and clinical utility distribution in Umarpada.",
+    "tags": [
+      "Healthcare Facility",
+      "MEP Engineering",
+      "Umarpada"
+    ],
+    "featured": false,
+    "completionYear": "2024"
+  },
+  {
+    "id": "proj-5",
+    "portfolioNo": 5,
+    "title": "Maharana Pratap Community Hall",
+    "category": "institutional",
+    "sector": "Institutional & Civic",
+    "location": "Gopipura, Surat",
+    "area": "Public Community Hall",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Public civic gathering hall in Gopipura, Surat engineered for high-occupancy HVAC, electrical distribution, plumbing, and fire safety.",
+    "tags": [
+      "Civic & Community",
+      "MEP Engineering",
+      "Gopipura, Surat"
+    ],
+    "featured": false,
+    "completionYear": "2024",
+    "profileEntries": [
+      {
+        "number": 12,
+        "title": "Maharana Pratap Hall @ Parsiwad-Gopipura, Surat",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "client": "Mr. Kirti Patel",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-7",
+    "portfolioNo": 7,
+    "title": "50-Bed Hospital",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Magdalla, Surat",
+    "area": "50-Bed Multi-Care Hospital",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "50-bed hospital development in Magdalla, Surat designed with clinical ventilation, backup electrical power, and hospital plumbing systems.",
+    "tags": [
+      "50-Bed Healthcare",
+      "MEP Engineering",
+      "Magdalla, Surat"
+    ],
+    "featured": false,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 10,
+        "title": "SMC 50-Bed Hospital, Rudh-Magdalla, Surat",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "client": "Mr. Kirti Patel",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-9",
+    "portfolioNo": 9,
+    "title": "MMH Hospital",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Vesu, Surat",
+    "area": "Hospital Development",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Hospital building services engineering in Vesu, Surat supporting medical utility coordination, fire protection, and electrical load planning.",
+    "tags": [
+      "Healthcare Facility",
+      "MEP Engineering",
+      "Vesu, Surat"
+    ],
+    "featured": false,
+    "completionYear": "2025",
+    "profileEntries": [
+      {
+        "number": 23,
+        "title": "MMH Hospital, Vesu",
+        "client": "Mr. Snehal Shah"
+      }
+    ],
+    "client": "Mr. Snehal Shah",
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-05",
+    "portfolioNo": 19,
+    "title": "Beautification of \"WalkWay\" at Panas",
+    "category": "landscape",
+    "sector": "Landscape",
+    "location": "Panas",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Landscape"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Rutvan Sheth",
+    "profileEntries": [
+      {
+        "number": 5,
+        "title": "Beautification of \"WalkWay\" at Panas",
+        "client": "Mr. Rutvan Sheth"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-06",
+    "portfolioNo": 20,
+    "title": "Health Center Building, Singanpore, Surat",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Singanpore, Surat",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Healthcare"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Kirti Patel",
+    "profileEntries": [
+      {
+        "number": 6,
+        "title": "Health Center Building, Singanpore, Surat",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-07",
+    "portfolioNo": 21,
+    "title": "Health Center Building, Katargam, Surat",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Katargam, Surat",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Healthcare"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Kirti Patel",
+    "profileEntries": [
+      {
+        "number": 7,
+        "title": "Health Center Building, Katargam, Surat",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-08",
+    "portfolioNo": 22,
+    "title": "Health Center Building, Chaprabhata, Surat",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Chaprabhata, Surat",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Healthcare"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Kirti Patel",
+    "profileEntries": [
+      {
+        "number": 8,
+        "title": "Health Center Building, Chaprabhata, Surat",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-09",
+    "portfolioNo": 23,
+    "title": "Health Center Building, Althan, Surat",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Althan, Surat",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Healthcare"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Kirti Patel",
+    "profileEntries": [
+      {
+        "number": 9,
+        "title": "Health Center Building, Althan, Surat",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-11",
+    "portfolioNo": 24,
+    "title": "Reliance Mid-Day Meal Centre",
+    "category": "hospitality",
+    "sector": "Hospitality",
+    "location": "Location not listed",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Hospitality"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Rutvan Sheth",
+    "profileEntries": [
+      {
+        "number": 11,
+        "title": "Reliance Mid-Day Meal Centre",
+        "client": "Mr. Rutvan Sheth"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-13",
+    "portfolioNo": 25,
+    "title": "Public Library @ Damka",
+    "category": "institutional",
+    "sector": "Institutional & Civic",
+    "location": "Damka",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Institutional & Civic"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Rutvan Sheth",
+    "profileEntries": [
+      {
+        "number": 13,
+        "title": "Public Library @ Damka",
+        "client": "Mr. Rutvan Sheth"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-14",
+    "portfolioNo": 26,
+    "title": "Public Library @ Shivrampura",
+    "category": "institutional",
+    "sector": "Institutional & Civic",
+    "location": "Shivrampura",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Institutional & Civic"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Rutvan Sheth",
+    "profileEntries": [
+      {
+        "number": 14,
+        "title": "Public Library @ Shivrampura",
+        "client": "Mr. Rutvan Sheth"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-17",
+    "portfolioNo": 27,
+    "title": "Community Hall @ Limbayat",
+    "category": "institutional",
+    "sector": "Institutional & Civic",
+    "location": "Limbayat",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Institutional & Civic"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Kirti Patel",
+    "profileEntries": [
+      {
+        "number": 17,
+        "title": "Community Hall @ Limbayat",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-18",
+    "portfolioNo": 28,
+    "title": "Ayurvedic Hospital @ Mehsana",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Mehsana",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Healthcare"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Kirti Patel",
+    "profileEntries": [
+      {
+        "number": 18,
+        "title": "Ayurvedic Hospital @ Mehsana",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-19",
+    "portfolioNo": 29,
+    "title": "Hospital Building @ Umalla, Bharuch",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Umalla, Bharuch",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Healthcare"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Kirti Patel",
+    "profileEntries": [
+      {
+        "number": 19,
+        "title": "Hospital Building @ Umalla, Bharuch",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-22",
+    "portfolioNo": 30,
+    "title": "Hospital Building @ Ammod",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Ammod",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Healthcare"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Kirti Patel",
+    "profileEntries": [
+      {
+        "number": 22,
+        "title": "Hospital Building @ Ammod",
+        "client": "Mr. Kirti Patel"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-26",
+    "portfolioNo": 31,
+    "title": "Reliance Crackers Canteen",
+    "category": "hospitality",
+    "sector": "Hospitality",
+    "location": "Location not listed",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Hospitality"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Rutvan Sheth",
+    "profileEntries": [
+      {
+        "number": 26,
+        "title": "Reliance Crackers Canteen",
+        "client": "Mr. Rutvan Sheth"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-32",
+    "portfolioNo": 32,
+    "title": "Emerald Shaligram @ VIP Road, Surat",
+    "category": "residential",
+    "sector": "Residential",
+    "location": "VIP Road, Surat",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Residential"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Mr. Niki Panchali",
+    "profileEntries": [
+      {
+        "number": 32,
+        "title": "Emerald Shaligram @ VIP Road, Surat",
+        "client": "Mr. Niki Panchali"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-33",
+    "portfolioNo": 33,
+    "title": "Hospital at Ahmedabad",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Ahmedabad",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Healthcare"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "UHPL Pvt. Ltd.",
+    "profileEntries": [
+      {
+        "number": 33,
+        "title": "Hospital at Ahmedabad",
+        "client": "UHPL Pvt. Ltd."
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-34",
+    "portfolioNo": 34,
+    "title": "Warehouse @ Kim",
+    "category": "industrial",
+    "sector": "Industrial",
+    "location": "Kim",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Industrial"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "Wallspace Architects",
+    "profileEntries": [
+      {
+        "number": 34,
+        "title": "Warehouse @ Kim",
+        "client": "Wallspace Architects"
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-35",
+    "portfolioNo": 35,
+    "title": "Paramdham Ashram, Mumbai",
+    "category": "institutional",
+    "sector": "Institutional & Civic",
+    "location": "Mumbai",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Institutional & Civic"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "UHPL Pvt. Ltd.",
+    "profileEntries": [
+      {
+        "number": 35,
+        "title": "Paramdham Ashram, Mumbai",
+        "client": "UHPL Pvt. Ltd."
+      }
+    ],
+    "projectCount": 1
+  },
+  {
+    "id": "proj-profile-36",
+    "portfolioNo": 36,
+    "title": "Empathy Hospital, Ahmedabad",
+    "category": "healthcare",
+    "sector": "Healthcare",
+    "location": "Ahmedabad",
+    "area": "",
+    "hasPhotos": false,
+    "image": "",
+    "gallery": [],
+    "description": "Listed in the Stratum Engineering company profile.",
+    "tags": [
+      "Company profile",
+      "Healthcare"
+    ],
+    "featured": false,
+    "completionYear": "",
+    "client": "UHPL Pvt. Ltd.",
+    "profileEntries": [
+      {
+        "number": 36,
+        "title": "Empathy Hospital, Ahmedabad",
+        "client": "UHPL Pvt. Ltd."
+      }
+    ],
+    "projectCount": 1
+  }
+]

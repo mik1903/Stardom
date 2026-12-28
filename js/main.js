@@ -119,7 +119,34 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- 4. Portfolio Filters (Two-Section Showcase + Roster) ---
   const filterBtns = document.querySelectorAll('.filter-btn');
 
+  // Company-profile metadata, escaped for both gallery and directory cards.
+  function profileMetadata(p) {
+    const entries = Array.isArray(p.profileEntries) ? p.profileEntries : [];
+    if (!p.client) return '';
+    const profile = entries.length > 1
+      ? '<details class="profile-zones"><summary>' + entries.length + ' projects in the company profile</summary><ul>' + entries.map(e => '<li>' + escapeHtml(e.title) + '</li>').join('') + '</ul></details>'
+      : entries.length === 1 && entries[0].title !== p.title
+        ? '<span class="profile-listing">Profile listing: ' + escapeHtml(entries[0].title) + '</span>' : '';
+    return '<div class="project-profile-meta"><span class="project-client"><strong>Client:</strong> ' + escapeHtml(p.client) + '</span>' + profile + '</div>';
+  }
+
+  function updatePortfolioSummary() {
+    const cards = [...document.querySelectorAll('.portfolio-card, .project-roster-item')];
+    if (!cards.length) return;
+    const weight = card => Number(card.dataset.projectCount) || 1;
+    const set = (key, value) => { const el = document.querySelector('[data-summary="' + key + '"]'); if (el) el.textContent = value; };
+    set('projects', cards.reduce((total, card) => total + weight(card), 0));
+    set('galleries', document.querySelectorAll('.portfolio-card').length);
+    set('directory', document.querySelectorAll('.project-roster-item').length);
+    filterBtns.forEach(btn => {
+      const category = btn.dataset.filter;
+      const count = cards.filter(card => category === 'all' || card.dataset.category === category).reduce((total, card) => total + weight(card), 0);
+      btn.textContent = btn.textContent.replace(/\s*\(\d+\)$/, '') + ' (' + count + ')';
+    });
+  }
+
   function applyPortfolioFilter(filter) {
+    updatePortfolioSummary();
     const showcaseSection = document.getElementById('featured-projects');
     const directorySection = document.getElementById('project-directory');
     const photoBadge = document.getElementById('photoProjectsCount');
@@ -129,7 +156,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let totalPhotosVisible = 0;
     document.querySelectorAll('.portfolio-card').forEach(card => {
       if (filter === 'all' || card.getAttribute('data-category') === filter) {
-        card.style.display = 'flex';
+        card.style.setProperty('display', 'flex', 'important');
         photoVisible++;
         try {
           const g = JSON.parse(card.getAttribute('data-gallery') || '[]');
@@ -138,17 +165,17 @@ document.addEventListener('DOMContentLoaded', () => {
           totalPhotosVisible += 1;
         }
       } else {
-        card.style.display = 'none';
+        card.style.setProperty('display', 'none', 'important');
       }
     });
 
     let listVisible = 0;
     document.querySelectorAll('.project-roster-item').forEach(item => {
       if (filter === 'all' || item.getAttribute('data-category') === filter) {
-        item.style.display = 'grid';
+        item.style.setProperty('display', 'grid', 'important');
         listVisible++;
       } else {
-        item.style.display = 'none';
+        item.style.setProperty('display', 'none', 'important');
       }
     });
 
@@ -164,7 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
     if (photoBadge) {
-      photoBadge.textContent = `${photoVisible} Project${photoVisible === 1 ? '' : 's'} \u2022 ${totalPhotosVisible} Photo${totalPhotosVisible === 1 ? '' : 's'}`;
+      photoBadge.textContent = `${photoVisible} Galler${photoVisible === 1 ? 'y' : 'ies'} \u2022 ${totalPhotosVisible} Photo${totalPhotosVisible === 1 ? '' : 's'}`;
     }
     if (listBadge) {
       listBadge.textContent = `${listVisible} Project${listVisible === 1 ? '' : 's'}`;
@@ -174,12 +201,15 @@ document.addEventListener('DOMContentLoaded', () => {
   if (filterBtns.length > 0) {
     filterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
+        filterBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
         applyPortfolioFilter(btn.getAttribute('data-filter') || 'all');
       });
     });
   }
+
+  if (filterBtns.length) updatePortfolioSummary();
 
   // --- 5. FAQ Accordion ---
   const faqItems = document.querySelectorAll('.faq-item');
@@ -243,6 +273,24 @@ document.addEventListener('DOMContentLoaded', () => {
   const statsSection = document.querySelector('.stats-strip');
   if (statsSection) {
     observer.observe(statsSection);
+  }
+
+  // Profile counters retain final values with JS disabled or reduced motion.
+  const profileSection = document.querySelector('.profile-experience');
+  if (profileSection && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const counters = [...profileSection.querySelectorAll('[data-profile-target]')];
+    const counterObserver = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      counterObserver.disconnect();
+      const start = performance.now();
+      const animate = now => {
+        const t = Math.min((now - start) / 1400, 1);
+        counters.forEach(el => { el.textContent = String(Math.round(Number(el.dataset.profileTarget) * (1 - Math.pow(1 - t, 3)))); });
+        if (t < 1) requestAnimationFrame(animate);
+      };
+      requestAnimationFrame(animate);
+    }, { threshold: 0.15 });
+    counterObserver.observe(profileSection);
   }
 
   // --- 7. Modal Open & Close ---
@@ -533,9 +581,20 @@ document.addEventListener('DOMContentLoaded', () => {
   const rosterList = document.querySelector('.project-roster-list');
 
   if (portfolioGrid) {
-    fetch('/api/projects')
-      .then(res => res.json())
-      .then(projects => {
+    // A public, project-only catalogue avoids exposing unrelated server configuration.
+    // If an API is available, keep its edits and supplement with the profile register.
+    const readProjects = url => fetch(url).then(res => {
+      if (!res.ok) throw new Error('Project catalogue unavailable');
+      return res.json();
+    }).then(value => Array.isArray(value) ? value : []).catch(() => []);
+    Promise.all([readProjects('/api/projects'), readProjects('data/profile-projects.json')])
+      .then(([apiProjects, profileProjects]) => {
+        const merged = new Map(profileProjects.map(p => [p.id, p]));
+        apiProjects.forEach(p => {
+          const profile = merged.get(p.id);
+          merged.set(p.id, profile ? { ...profile, ...p, client: profile.client, profileEntries: profile.profileEntries, projectCount: profile.projectCount } : p);
+        });
+        const projects = [...merged.values()];
         if (Array.isArray(projects) && projects.length > 0) {
           const photoProjects = projects.filter(p => p.hasPhotos !== false && p.image);
           const listProjects = projects.filter(p => p.hasPhotos === false || !p.image);
@@ -550,7 +609,7 @@ document.addEventListener('DOMContentLoaded', () => {
               const numLabel = String(p.portfolioNo || idx + 1).padStart(2, '0');
               const galleryAttr = escapeHtml(JSON.stringify(gallery));
               return `
-                <div class="portfolio-card" data-category="${escapeHtml(p.category || 'residential')}" data-project-title="${escapeHtml(p.title)}" data-project-location="${escapeHtml(p.location || 'India')}" data-gallery="${galleryAttr}">
+                <div class="portfolio-card" data-category="${escapeHtml(p.category || 'residential')}" data-project-count="${Number(p.projectCount) || 1}" data-project-title="${escapeHtml(p.title)}" data-project-location="${escapeHtml(p.location || 'India')}" data-gallery="${galleryAttr}">
                   <div class="portfolio-img-box has-gallery">
                     <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" loading="lazy">
                     <span class="portfolio-tag-overlay">${escapeHtml(p.sector || p.category || 'Engineering')}</span>
@@ -570,6 +629,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <span>Portfolio #${numLabel} &bull; ${escapeHtml(p.location || 'India')}</span>
                       </div>
                       <h3>${escapeHtml(p.title)}</h3>
+                      ${profileMetadata(p)}
                     </div>
                     <p>${escapeHtml(p.description)}</p>
                     <div class="project-meta-chips">
@@ -594,7 +654,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 ? '<svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 11h-4v4h-4v-4H6v-4h4V6h4v4h4v4z"/></svg>'
                 : '<svg viewBox="0 0 24 24"><path d="M4 10v7h3v-7H4zm6 0v7h3v-7h-3zM2 22h19v-3H2v3zm14-12v7h3v-7h-3zm-4.5-9L2 6v2h19V6l-9.5-5z"/></svg>';
               return `
-                <article class="project-roster-item" data-category="${escapeHtml(p.category || 'healthcare')}">
+                <article class="project-roster-item" data-category="${escapeHtml(p.category || 'healthcare')}" data-project-count="${Number(p.projectCount) || 1}">
                   <div class="roster-badge-col">
                     <div class="roster-icon-box" aria-hidden="true">${iconSvg}</div>
                     <span class="roster-ref-no">#${numLabel}</span>
@@ -608,6 +668,7 @@ document.addEventListener('DOMContentLoaded', () => {
                       </span>
                     </div>
                     <h3 class="roster-title">${escapeHtml(p.title)}</h3>
+                    ${profileMetadata(p)}
                     <p class="roster-desc">${escapeHtml(p.description)}</p>
                     <div class="roster-tags">
                       ${tags.map(t => `<span class="meta-chip">${escapeHtml(t)}</span>`).join('')}
