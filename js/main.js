@@ -1196,16 +1196,16 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // --- 15. Dark / Light Mode Switcher with Circular Reveal Animation ---
-  const applyTheme = (themeName) => {
+  const applyTheme = (themeName, persist = true) => {
     const isLight = themeName === 'light';
     if (isLight) {
       document.documentElement.classList.add('light-theme');
       document.body.classList.add('light-theme');
-      try { localStorage.setItem('stratum_theme', 'light'); } catch (e) {}
+      if (persist) { try { localStorage.setItem('stratum_theme', 'light'); } catch (e) {} }
     } else {
       document.documentElement.classList.remove('light-theme');
       document.body.classList.remove('light-theme');
-      try { localStorage.setItem('stratum_theme', 'dark'); } catch (e) {}
+      if (persist) { try { localStorage.setItem('stratum_theme', 'dark'); } catch (e) {} }
     }
 
     // Synchronize standalone logo images if any don't use dual classes
@@ -1220,7 +1220,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Update button accessibility labels
-    document.querySelectorAll('.theme-toggle-btn').forEach(btn => {
+    document.querySelectorAll('.theme-toggle-btn, .drawer-theme-toggle-btn').forEach(btn => {
       const label = isLight ? 'Switch to Dark Mode' : 'Switch to Light Mode';
       btn.setAttribute('title', label);
       btn.setAttribute('aria-label', label);
@@ -1347,11 +1347,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Initial Sync from stored preference
-  try {
-    const savedTheme = localStorage.getItem('stratum_theme');
-    if (savedTheme === 'light') {
-      applyTheme('light');
-    }
-  } catch (e) {}
+  // Synchronize the early page theme without saving a new preference.
+  applyTheme(document.documentElement.classList.contains('light-theme') ? 'light' : 'dark', false);
 });

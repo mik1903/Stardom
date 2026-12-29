@@ -1,6 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="light-theme">
 <head>
+  <script>
+    // Light is the default; dark is applied only when explicitly selected.
+    try {
+      if (localStorage.getItem('stratum_theme') === 'dark') {
+        document.documentElement.classList.remove('light-theme');
+      }
+    } catch (e) {}
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>MEP Engineering | Stratum Engineering</title>
@@ -28,17 +36,6 @@
 <body>
 
 <!-- catalog:header -->
-  <script>
-    (function() {
-      try {
-        var theme = localStorage.getItem('stratum_theme');
-        if (theme === 'light') {
-          document.documentElement.classList.add('light-theme');
-          if (document.body) document.body.classList.add('light-theme');
-        }
-      } catch (e) {}
-    })();
-  </script>
   <!-- TOPBAR -->
   <div class="topbar">
     <div class="container">
@@ -807,7 +804,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/main.js?v=49.0"></script>
+  <script src="js/main.js?v=50.0"></script>
   <script src="js/hero-mep-scan.js" defer></script>
 </body>
 </html>
