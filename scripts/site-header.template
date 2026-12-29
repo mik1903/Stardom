@@ -1,14 +1,3 @@
-  <script>
-    (function() {
-      try {
-        var theme = localStorage.getItem('stratum_theme');
-        if (theme === 'light') {
-          document.documentElement.classList.add('light-theme');
-          if (document.body) document.body.classList.add('light-theme');
-        }
-      } catch (e) {}
-    })();
-  </script>
   <!-- TOPBAR -->
   <div class="topbar">
     <div class="container">

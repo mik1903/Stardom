@@ -1,6 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="light-theme">
 <head>
+  <script>
+    // Light is the default; dark is applied only when explicitly selected.
+    try {
+      if (localStorage.getItem('stratum_theme') === 'dark') {
+        document.documentElement.classList.remove('light-theme');
+      }
+    } catch (e) {}
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Why MEP Engineering Matters | Stratum Engineering</title>
@@ -214,17 +222,6 @@
 <body>
 
 <!-- catalog:header -->
-  <script>
-    (function() {
-      try {
-        var theme = localStorage.getItem('stratum_theme');
-        if (theme === 'light') {
-          document.documentElement.classList.add('light-theme');
-          if (document.body) document.body.classList.add('light-theme');
-        }
-      } catch (e) {}
-    })();
-  </script>
   <!-- TOPBAR -->
   <div class="topbar">
     <div class="container">
@@ -722,7 +719,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/main.js?v=47.0"></script>
+  <script src="js/main.js?v=50.0"></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"Why do I need a separate MEP design?","acceptedAnswer":{"@type":"Answer","text":"Because ducts, cables, pipes and sprinklers share the same ceiling and shafts. Designing them together, from the architect's drawings, avoids clashes and gives you quantities and approval drawings before site work starts."}},
