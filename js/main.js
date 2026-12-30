@@ -64,18 +64,21 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileToggle = document.querySelector('.mobile-toggle');
   const mobileDrawer = document.querySelector('.mobile-drawer');
   const drawerCloseBtn = document.querySelector('.drawer-close-btn');
-  // Add the same direct company profile download to every site's mobile menu.
-  const drawerNav = mobileDrawer?.querySelector('.drawer-links');
-  if (drawerNav && !drawerNav.querySelector('[data-company-profile-download]')) {
-    const profileLink = document.createElement('a');
+  // Keep the profile download a separate CTA, not a navigation list item.
+  const drawerCta = mobileDrawer?.querySelector('.drawer-cta-box');
+  if (drawerCta) {
+    let profileLink = mobileDrawer.querySelector('[data-company-profile-download]');
+    if (!profileLink) {
+      profileLink = document.createElement('a');
+      profileLink.setAttribute('data-company-profile-download', '');
+    }
     profileLink.href = 'assets/documents/stratum-engineering-profile.pdf';
     profileLink.download = 'Stratum Engineering Profile.pdf';
-    profileLink.className = 'drawer-link';
-    profileLink.setAttribute('data-company-profile-download', '');
+    profileLink.className = 'btn btn-outline drawer-profile-download';
     profileLink.textContent = 'Download Company Profile (PDF) ↓';
-    const aboutLink = drawerNav.querySelector('a[href="about.html"]');
-    if (aboutLink) aboutLink.after(profileLink);
-    else drawerNav.append(profileLink);
+    const enquireButton = drawerCta.querySelector('.drawer-enquiry');
+    if (enquireButton) enquireButton.after(profileLink);
+    else drawerCta.prepend(profileLink);
   }
   const drawerLinks = document.querySelectorAll('.drawer-link');
   const drawerOverlay = document.querySelector('.drawer-overlay');
