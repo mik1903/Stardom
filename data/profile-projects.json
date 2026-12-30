@@ -743,14 +743,36 @@
     "sector": "Institutional & Civic",
     "location": "Gopipura, Surat",
     "area": "Public Community Hall",
-    "hasPhotos": false,
-    "image": "",
-    "gallery": [],
+    "hasPhotos": true,
+    "image": "assets/projects/maharana-pratap-hall-01.jpg",
+    "gallery": [
+      {
+        "src": "assets/projects/maharana-pratap-hall-01.jpg",
+        "caption": "Exterior Corner and Hall Signage"
+      },
+      {
+        "src": "assets/projects/maharana-pratap-hall-02.jpg",
+        "caption": "Street-facing Facade"
+      },
+      {
+        "src": "assets/projects/maharana-pratap-hall-03.jpg",
+        "caption": "Entrance and Window Elevation"
+      },
+      {
+        "src": "assets/projects/maharana-pratap-hall-04.jpg",
+        "caption": "Maharana Pratap Hall Signage"
+      },
+      {
+        "src": "assets/projects/maharana-pratap-hall-05.jpg",
+        "caption": "Front Elevation"
+      }
+    ],
     "description": "Public civic gathering hall in Gopipura, Surat engineered for high-occupancy HVAC, electrical distribution, plumbing, and fire safety.",
     "tags": [
       "Civic & Community",
       "MEP Engineering",
-      "Gopipura, Surat"
+      "Gopipura, Surat",
+      "5 Photos"
     ],
     "featured": false,
     "completionYear": "2024",
