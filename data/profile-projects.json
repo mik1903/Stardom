@@ -394,18 +394,30 @@
     "location": "Valsad",
     "area": "Mixed-Use Residential",
     "hasPhotos": true,
-    "image": "assets/projects/divyesh-apartment-01.jpg",
+    "image": "assets/projects/divyesh-apartment-02.jpg",
     "gallery": [
       {
-        "src": "assets/projects/divyesh-apartment-01.jpg",
-        "caption": "Exterior View"
+        "src": "assets/projects/divyesh-apartment-02.jpg",
+        "caption": "Street Corner & Exterior"
+      },
+      {
+        "src": "assets/projects/divyesh-apartment-03.jpg",
+        "caption": "Street-Level Façade"
+      },
+      {
+        "src": "assets/projects/divyesh-apartment-04.jpg",
+        "caption": "Front Elevation"
+      },
+      {
+        "src": "assets/projects/divyesh-apartment-05.jpg",
+        "caption": "Aerial Site View"
       }
     ],
     "description": "Multi-storey residential and ground-level retail apartment building in Valsad.",
     "tags": [
       "Residential Project",
       "Valsad",
-      "1 Photo"
+      "4 Photos"
     ],
     "featured": true,
     "completionYear": "2024",
