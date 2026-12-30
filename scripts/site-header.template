@@ -60,6 +60,7 @@
     </div>
     <div class="drawer-links">
       <!-- drawer-navigation -->
+      <a href="assets/documents/stratum-engineering-profile.pdf" download="Stratum Engineering Profile.pdf" class="drawer-link" data-company-profile-download>Download Company Profile (PDF) &darr;</a>
     </div>
     <div style="margin-top:auto; padding-top:20px;">
       <div class="drawer-contact-links">
